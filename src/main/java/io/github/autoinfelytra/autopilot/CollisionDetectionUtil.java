@@ -16,7 +16,7 @@ public class CollisionDetectionUtil {
     public static final int scanAheadTicks = 5;
 
     public static void cancelFlightIfObstacleDetected(PlayerEntity player, World world) {
-        Vec3d playerPos = player.getPos();
+        Vec3d playerPos = player.getEntityPos();
         Vec3d velocity = player.getVelocity();
 
         Vec3d scanVelocity = velocity.multiply(scanAheadTicks);

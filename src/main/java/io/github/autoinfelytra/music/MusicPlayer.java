@@ -29,7 +29,7 @@ public class MusicPlayer {
             //PLAYING WAIT
             if (musicNumber == 1 && !isPlayingMusic) {
                 if (AutomaticElytraConfig.HANDLER.instance().play_wait_disc) {
-                    player.playSoundToPlayer(SoundEvents.MUSIC_DISC_WAIT.value(), SoundCategory.MASTER, AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
+                    player.playSound(SoundEvents.MUSIC_DISC_WAIT.value(), AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
                     isPlayingMusic = true;
                 }
                 player.sendMessage(Text.literal("Playing Wait"), true);
@@ -38,7 +38,7 @@ public class MusicPlayer {
             //EMBARK
             if (musicNumber == 2 && !isPlayingMusic) {
                 if (AutomaticElytraConfig.HANDLER.instance().play_embark) {
-                    player.playSoundToPlayer(EMBARK, SoundCategory.MASTER, AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
+                    player.playSound(EMBARK, AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
                     isPlayingMusic = true;
                 }
                 player.sendMessage(Text.literal("Playing Embark On A New Journey"), true);
@@ -47,7 +47,7 @@ public class MusicPlayer {
             //SWEEPING CLOUDS
             if (musicNumber == 3 && !isPlayingMusic) {
                 if (AutomaticElytraConfig.HANDLER.instance().play_clouds) {
-                    player.playSoundToPlayer(SWEEPING_CLOUDS_SOUND, SoundCategory.MASTER, AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
+                    player.playSound(SWEEPING_CLOUDS_SOUND, AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
                     isPlayingMusic = true;
                 }
                 player.sendMessage(Text.literal("Playing Sweeping Through The Clouds"), true);
@@ -56,7 +56,7 @@ public class MusicPlayer {
             //OTHERSIDE
             if (musicNumber == 4 && !isPlayingMusic) {
                 if (AutomaticElytraConfig.HANDLER.instance().play_otherside_disc) {
-                    player.playSoundToPlayer(SoundEvents.MUSIC_DISC_OTHERSIDE.value(), SoundCategory.MASTER, AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
+                    player.playSound(SoundEvents.MUSIC_DISC_OTHERSIDE.value(), AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
                     isPlayingMusic = true;
                 }
                 player.sendMessage(Text.literal("Playing Otherside"), true);
@@ -65,7 +65,7 @@ public class MusicPlayer {
             //SUNSHINE
             if (musicNumber == 5 && !isPlayingMusic) {
                 if (AutomaticElytraConfig.HANDLER.instance().play_sunshine) {
-                    player.playSoundToPlayer(SUNSHINE, SoundCategory.MASTER, AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
+                    player.playSound(SUNSHINE, AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
                     isPlayingMusic = true;
                 }
                 player.sendMessage(Text.literal("Playing The First Ray Of Sunshine"), true);
@@ -74,7 +74,7 @@ public class MusicPlayer {
             //PIGSTEP
             if (musicNumber == 6 && !isPlayingMusic) {
                 if (AutomaticElytraConfig.HANDLER.instance().play_pigstep_disc) {
-                    player.playSoundToPlayer(SoundEvents.MUSIC_DISC_PIGSTEP.value(), SoundCategory.MASTER, AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
+                    player.playSound(SoundEvents.MUSIC_DISC_PIGSTEP.value(), AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
                     isPlayingMusic = true;
                 }
                 player.sendMessage(Text.literal("Playing Pigstep"), true);
@@ -83,7 +83,7 @@ public class MusicPlayer {
             //
             if (musicNumber == 7 && !isPlayingMusic) {
                 if (AutomaticElytraConfig.HANDLER.instance().play_mellohi_disc) {
-                    player.playSoundToPlayer(SoundEvents.MUSIC_DISC_MELLOHI.value(), SoundCategory.MASTER, AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
+                    player.playSound(SoundEvents.MUSIC_DISC_MELLOHI.value(), AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
                     isPlayingMusic = true;
                 }
                 player.sendMessage(Text.literal("Playing Mellohi"), true);
@@ -92,7 +92,7 @@ public class MusicPlayer {
             //FEELING
             if (musicNumber == 8 && !isPlayingMusic) {
                 if (AutomaticElytraConfig.HANDLER.instance().play_feeling) {
-                    player.playSoundToPlayer(FEELING, SoundCategory.MASTER, AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
+                    player.playSound(FEELING, AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
                     isPlayingMusic = true;
                 }
                 player.sendMessage(Text.literal("Playing A Feeling Like Never Before"), true);
@@ -101,7 +101,7 @@ public class MusicPlayer {
             //HOMESICK
             if (musicNumber == 9 && !isPlayingMusic) {
                 if (AutomaticElytraConfig.HANDLER.instance().play_homesick) {
-                    player.playSoundToPlayer(HOMESICK, SoundCategory.MASTER, AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
+                    player.playSound(HOMESICK, AutomaticElytraConfig.HANDLER.instance().volume, 1.0f);
                     isPlayingMusic = true;
                 }
                 player.sendMessage(Text.literal("Playing Homesick"), true);

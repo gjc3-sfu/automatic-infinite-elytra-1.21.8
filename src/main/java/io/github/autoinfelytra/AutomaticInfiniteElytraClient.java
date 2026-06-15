@@ -32,6 +32,7 @@ public class AutomaticInfiniteElytraClient implements net.fabricmc.api.ClientMod
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
     private static KeyBinding keyBinding;
+    public static final KeyBinding.Category KEY_AUTO_ELYTRA_CATEGORY = KeyBinding.Category.create(Identifier.of(MOD_ID, "text.elytraautoflight.title"));
     public static AutomaticInfiniteElytraClient instance;
 
     private static boolean lastPressed = false;
@@ -88,7 +89,7 @@ public class AutomaticInfiniteElytraClient implements net.fabricmc.api.ClientMod
                 "key.elytraautoflight.toggle", // The translation key of the keybinding's name
                 InputUtil.Type.KEYSYM, // The type of the keybinding, KEYSYM for keyboard, MOUSE for mouse.
                 GLFW.GLFW_KEY_RIGHT_ALT, // The keycode of the key
-                "text.elytraautoflight.title" // The translation key of the keybinding's category.
+                KEY_AUTO_ELYTRA_CATEGORY
         );
 
         KeyBindingHelper.registerKeyBinding(keyBinding);
@@ -207,7 +208,7 @@ public class AutomaticInfiniteElytraClient implements net.fabricmc.api.ClientMod
 
     private static void computeVelocity()
     {
-        Vec3d newPosition = minecraftClient.player.getPos();
+        Vec3d newPosition = minecraftClient.player.getEntityPos();
         if (previousPosition == null)
             previousPosition = newPosition;
         Vec3d difference = new Vec3d(newPosition.x - previousPosition.x, newPosition.y - previousPosition.y, newPosition.z - previousPosition.z);

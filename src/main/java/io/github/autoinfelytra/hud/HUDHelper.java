@@ -71,7 +71,7 @@ public class HUDHelper {
     }
 
     private static int altitude(PlayerEntity player){
-        World world = player.getWorld();
+        World world = player.getEntityWorld();
         BlockPos blockPos = player.getBlockPos();
         int counter = 0;
         while(world.getBlockState(blockPos).isAir() && !isOverVoid(blockPos)){
